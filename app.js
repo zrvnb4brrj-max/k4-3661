@@ -1,3 +1,4 @@
+
 // MOBILE MENU
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".desktop-nav");
@@ -93,16 +94,20 @@ hero?.addEventListener("pointerleave", () => {
   }
 
   // لا تعرض المقدمة أكثر من مرة في الجلسة نفسها
-  if (sessionStorage.getItem("kiaIntroPlayed")) {
-    finishIntro();
-    return;
-  }
+  try {
+    if (sessionStorage.getItem("kiaIntroPlayed")) {
+      finishIntro();
+      return;
+    }
 
-  sessionStorage.setItem("kiaIntroPlayed", "true");
+    sessionStorage.setItem("kiaIntroPlayed", "true");
+  } catch (error) {
+    // إذا تعذر استخدام sessionStorage تستمر المقدمة بشكل طبيعي
+  }
 
   document.body.style.overflow = "hidden";
 
-  // تشغيل كشحة الأنوار بعد توقف السيارة
+  // تشغيل كشحة الأنوار البيضاء بعد توقف السيارة
   const lightTimer = setTimeout(() => {
     intro.classList.add("lights-on");
   }, 3900);
