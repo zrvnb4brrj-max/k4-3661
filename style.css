@@ -1,4 +1,3 @@
-
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:#090a0c;color:#f5f5f3;font-family:"IBM Plex Sans Arabic",sans-serif;overflow-x:hidden}
@@ -15,6 +14,7 @@ body{margin:0;background:#090a0c;color:#f5f5f3;font-family:"IBM Plex Sans Arabic
 .header-cta{border:1px solid #ffffff55;padding:12px 18px}
 .header-cta span{margin-right:12px}
 .menu-toggle{display:none;background:none;border:0}
+
 .hero{height:min(900px,100svh);min-height:690px;position:relative;display:flex;align-items:center;padding:100px 11% 80px;overflow:hidden;background:#111}
 .hero-image,.hero-shade{position:absolute;inset:0}
 .hero-image{background-image:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=90");background-size:cover;background-position:center 58%;transform:scale(1.06);animation:heroReveal 1.8s cubic-bezier(.2,.7,.2,1) forwards}
@@ -42,6 +42,7 @@ body{margin:0;background:#090a0c;color:#f5f5f3;font-family:"IBM Plex Sans Arabic
 .hero-controls{display:flex;gap:8px;direction:ltr}
 .hero-control{height:38px;width:38px;border:1px solid #ffffff70;background:#ffffff0a;color:#fff;font-size:18px;cursor:pointer}
 .hero-vertical{position:absolute;right:3%;top:47%;writing-mode:vertical-rl;font-size:9px;letter-spacing:3px;color:#ffffff8a;direction:ltr}
+
 .section-wrap{padding:125px 11%}
 .intro{background:#0c0d0f}
 .intro-grid{display:grid;grid-template-columns:1.1fr .7fr;align-items:end;gap:12%;margin-top:35px}
@@ -51,6 +52,7 @@ body{margin:0;background:#090a0c;color:#f5f5f3;font-family:"IBM Plex Sans Arabic
 .intro-side p,.section-heading>p{font-size:15px;line-height:2.1;color:#a9aaad;max-width:370px}
 .under-link{display:inline-block;margin-top:24px;padding-bottom:12px;border-bottom:1px solid #777}
 .intro-rule{display:flex;justify-content:space-between;border-top:1px solid #ffffff25;margin-top:90px;padding-top:18px;color:#777;font-size:9px;letter-spacing:2px;direction:ltr}
+
 .models{background:#f0f0ed;color:#111;padding-top:120px;padding-bottom:130px}
 .section-heading{display:flex;align-items:end;justify-content:space-between;gap:30px}
 .models .section-kicker,.branches .section-kicker{color:#777}
@@ -65,7 +67,7 @@ body{margin:0;background:#090a0c;color:#f5f5f3;font-family:"IBM Plex Sans Arabic
 .car-card[hidden]{display:none}
 .car-image{height:245px;display:block;position:relative;overflow:hidden;background:#d9d9d5;color:#fff}
 .car-image:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(0deg,#0008,transparent)}
-.car-image img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(.78)}
+.car-image img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(.9)}
 .car-card:hover .car-image img{transform:scale(1.07)}
 .car-number{position:absolute;z-index:1;bottom:16px;right:17px;font-size:9px;letter-spacing:2px;direction:ltr}
 .card-arrow{position:absolute;z-index:1;top:14px;left:15px;background:#ffffffed;color:#111;width:34px;height:34px;display:grid;place-items:center}
@@ -75,6 +77,7 @@ body{margin:0;background:#090a0c;color:#f5f5f3;font-family:"IBM Plex Sans Arabic
 .model-year{font-size:8px;letter-spacing:1.5px;color:#999;direction:ltr;margin-top:8px}
 .car-cta{display:flex;justify-content:space-between;text-decoration:none;color:#222;font-size:11px;padding-top:13px}
 .disclaimer{font-size:10px;line-height:1.8;color:#858585;margin-top:28px}
+
 .feature{height:650px;position:relative;display:flex;align-items:center;padding:0 13%;overflow:hidden}
 .feature-photo,.feature-overlay{position:absolute;inset:0}
 .feature-photo{background:url("https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=2000&q=85") center/cover;transform:scale(1.03)}
@@ -83,6 +86,7 @@ body{margin:0;background:#090a0c;color:#f5f5f3;font-family:"IBM Plex Sans Arabic
 .feature-content h2{font-size:clamp(64px,8vw,105px);line-height:1.12;font-weight:500;margin:24px 0}
 .feature-content p{color:#d0d0d0;font-size:14px;margin-bottom:30px}
 .feature-label{position:absolute;bottom:35px;left:6%;font-size:9px;letter-spacing:2px;color:#ffffffa0;direction:ltr}
+
 .branches{background:#f0f0ed;color:#111;padding-top:120px;padding-bottom:110px}
 .branches .section-heading h2 span{color:#999}
 .branches .section-heading>p{color:#777}
@@ -92,6 +96,7 @@ body{margin:0;background:#090a0c;color:#f5f5f3;font-family:"IBM Plex Sans Arabic
 .branch-info h3{font-size:20px;font-weight:500;margin:0}
 .branch-info p{font-size:12px;color:#777;margin-bottom:0}
 .round-link{height:48px;width:48px;border:1px solid #aaa;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#111;font-size:20px}
+
 .contact{padding-top:130px;padding-bottom:130px}
 .contact-grid{display:grid;grid-template-columns:1fr .8fr;gap:12%;margin-top:35px}
 .contact h2{font-size:clamp(55px,7vw,88px)}
@@ -103,72 +108,252 @@ body{margin:0;background:#090a0c;color:#f5f5f3;font-family:"IBM Plex Sans Arabic
 .contact input::placeholder{color:#666}
 .submit-button{margin-top:8px;width:max-content}
 .form-note{font-size:10px;color:#777;line-height:1.8;margin:0}
+
 .footer{min-height:90px;border-top:1px solid #ffffff20;padding:20px 6.2%;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#777;font-size:10px}
 .footer>a:last-child{color:#ccc;text-decoration:none}
 .footer .brand-kia{font-size:20px}
+
 @keyframes heroReveal{to{transform:scale(1)}}
 
+/* CINEMATIC INTRO */
+.cinematic-intro{
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  direction:ltr;
+  background:
+    radial-gradient(ellipse at 50% 72%,#242a32 0%,#0a0c10 48%,#020304 100%);
+  opacity:1;
+  visibility:visible;
+  transition:opacity 1s ease,visibility 1s ease;
+}
+.cinematic-intro.is-hidden{
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+}
+.intro-brand{
+  position:absolute;
+  top:9%;
+  z-index:4;
+  color:#fff;
+  font-size:15px;
+  letter-spacing:6px;
+  opacity:0;
+  animation:introText .8s .4s forwards;
+}
+.intro-brand span{
+  color:#aab0ba;
+  font-size:10px;
+  letter-spacing:3px;
+}
+.intro-road{
+  position:absolute;
+  bottom:-20%;
+  width:150%;
+  height:65%;
+  background:linear-gradient(180deg,transparent,#171c23 42%,#080a0d);
+  transform:perspective(350px) rotateX(48deg);
+  transform-origin:bottom;
+}
+.intro-road:after{
+  content:"";
+  position:absolute;
+  top:30%;
+  left:50%;
+  width:2px;
+  height:90%;
+  background:linear-gradient(transparent,#ffffff70,transparent);
+  box-shadow:0 0 30px #fff;
+}
+.intro-car{
+  position:absolute;
+  z-index:3;
+  bottom:13%;
+  width:min(88vw,1100px);
+  opacity:0;
+  transform:translateY(55vh) scale(.32);
+  animation:carArrival 4.3s cubic-bezier(.18,.75,.25,1) .4s forwards;
+}
+.intro-car img{
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  filter:drop-shadow(0 20px 35px #000);
+}
+.headlight{
+  position:absolute;
+  bottom:32%;
+  width:34%;
+  height:110%;
+  pointer-events:none;
+  opacity:0;
+  filter:blur(18px);
+  background:linear-gradient(180deg,#fff9,#e8f4ff30 55%,transparent);
+}
+.headlight-left{left:4%;transform:rotate(-18deg)}
+.headlight-right{right:4%;transform:rotate(18deg)}
+.cinematic-intro.lights-on .headlight{
+  animation:whiteLights .9s ease forwards;
+}
+.intro-flash{
+  position:absolute;
+  inset:0;
+  z-index:5;
+  opacity:0;
+  pointer-events:none;
+  background:#fff;
+}
+.cinematic-intro.lights-on .intro-flash{
+  animation:lightFlash .8s ease;
+}
+.intro-caption{
+  position:absolute;
+  z-index:4;
+  bottom:8%;
+  display:flex;
+  align-items:center;
+  flex-direction:column;
+  color:#fff;
+  opacity:0;
+  animation:introText 1s 1.8s forwards;
+}
+.intro-caption span{font-size:10px;letter-spacing:6px}
+.intro-caption strong{
+  font-size:clamp(40px,7vw,75px);
+  font-weight:500;
+  letter-spacing:5px;
+}
+.intro-caption small{
+  font-size:9px;
+  letter-spacing:4px;
+  color:#aab0ba;
+}
+.intro-skip{
+  position:absolute;
+  z-index:10;
+  bottom:30px;
+  right:30px;
+  padding:12px 18px;
+  border:1px solid #ffffff55;
+  color:#fff;
+  background:#ffffff12;
+  backdrop-filter:blur(12px);
+  font-family:inherit;
+  font-size:11px;
+  cursor:pointer;
+}
+.intro-skip span{margin-left:10px}
+
+@keyframes carArrival{
+  0%{opacity:0;transform:translateY(55vh) scale(.32)}
+  25%{opacity:1}
+  75%,100%{opacity:1;transform:translateY(0) scale(1)}
+}
+@keyframes whiteLights{
+  0%{opacity:0}
+  25%{opacity:1}
+  45%{opacity:.25}
+  65%{opacity:1}
+  100%{opacity:.85}
+}
+@keyframes lightFlash{
+  0%,100%{opacity:0}
+  30%{opacity:.9}
+  55%{opacity:.15}
+}
+@keyframes introText{
+  from{opacity:0;transform:translateY(12px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
 @media(max-width:900px){
-.site-header{padding:0 5%;height:72px}
-.desktop-nav{gap:18px}
-.hero{padding-right:8%;padding-left:8%}
-.hero-topline,.hero-bottom{left:5%;right:5%}
-.section-wrap{padding:95px 8%}
-.car-grid{grid-template-columns:repeat(2,1fr)}
-.car-image{height:230px}
-.feature{padding:0 8%}
-.hero-vertical{display:none}
+  .site-header{padding:0 5%;height:72px}
+  .desktop-nav{gap:18px}
+  .hero{padding-right:8%;padding-left:8%}
+  .hero-topline,.hero-bottom{left:5%;right:5%}
+  .section-wrap{padding:95px 8%}
+  .car-grid{grid-template-columns:repeat(2,1fr)}
+  .car-image{height:230px}
+  .feature{padding:0 8%}
+  .hero-vertical{display:none}
 }
 
 @media(max-width:650px){
-.site-header{height:66px}
-.brand-kia{font-size:22px}
-.desktop-nav{display:none;position:absolute;top:66px;right:0;left:0;background:#0b0c0e;padding:22px 7%;flex-direction:column;gap:20px;border-bottom:1px solid #333}
-.desktop-nav.open{display:flex}
-.header-cta{margin-right:auto;margin-left:15px;padding:9px 11px;font-size:10px}
-.menu-toggle{display:grid;gap:5px;padding:10px;background:none;border:0}
-.menu-toggle i{width:22px;height:1px;background:#fff;display:block}
-.hero{min-height:760px;height:94svh;padding:100px 7% 100px;align-items:center}
-.hero-image{background-position:58% center}
-.hero-shade{background:linear-gradient(0deg,#090a0c 0%,#090a0c66 48%,#090a0c45 100%),linear-gradient(90deg,#090a0c99,transparent)}
-.hero-topline{top:91px;font-size:8px}
-.hero-content{margin-top:30px}
-.hero h1{font-size:76px;letter-spacing:-3px;margin:20px 0}
-.hero-copy{font-size:13px;max-width:290px}
-.hero-actions{gap:20px;flex-wrap:wrap}
-.button{height:49px;padding:0 17px;gap:22px;font-size:11px}
-.text-link{font-size:11px}
-.hero-bottom{bottom:22px}
-.hero-caption{display:none}
-.scroll-cue{font-size:9px}
-.hero-control{height:33px;width:33px}
-.section-wrap{padding:78px 7%}
-.intro-grid,.contact-grid{grid-template-columns:1fr;gap:25px}
-.intro h2,.section-heading h2{font-size:54px}
-.intro-side p,.section-heading>p{font-size:13px}
-.intro-rule{margin-top:55px;font-size:7px}
-.intro-rule span:last-child{display:none}
-.section-heading{align-items:start;flex-direction:column;gap:10px}
-.filter-row{gap:22px;margin:35px 0 23px}
-.car-grid{grid-template-columns:1fr;gap:32px}
-.car-image{height:250px}
-.car-meta h3{font-size:23px}
-.feature{height:590px;padding:0 7%}
-.feature-photo{background-position:58% center}
-.feature-content h2{font-size:72px}
-.branch-panel{grid-template-columns:1fr auto;gap:15px}
-.branch-mark{grid-column:1/-1}
-.branch-info h3{font-size:17px}
-.branch-info p{font-size:11px}
-.round-link{height:42px;width:42px}
-.contact-grid{margin-top:25px}
-.contact h2{font-size:64px}
-.contact form{margin-top:15px}
-.footer{padding:22px 7%;flex-wrap:wrap}
-.footer>span{order:3;width:100%;text-align:center}
-.footer>a:last-child{font-size:9px}
+  .site-header{height:66px}
+  .brand-kia{font-size:22px}
+  .desktop-nav{
+    display:none;
+    position:absolute;
+    top:66px;
+    right:0;
+    left:0;
+    padding:22px 7%;
+    flex-direction:column;
+    gap:20px;
+    background:#0b0c0e;
+    border-bottom:1px solid #333;
+  }
+  .desktop-nav.open{display:flex}
+  .header-cta{margin-right:auto;margin-left:15px;padding:9px 11px;font-size:10px}
+  .menu-toggle{display:grid;gap:5px;padding:10px;background:none;border:0}
+  .menu-toggle i{width:22px;height:1px;background:#fff;display:block}
+  .hero{min-height:760px;height:94svh;padding:100px 7% 100px;align-items:center}
+  .hero-image{background-position:58% center}
+  .hero-shade{background:linear-gradient(0deg,#090a0c 0%,#090a0c66 48%,#090a0c45 100%),linear-gradient(90deg,#090a0c99,transparent)}
+  .hero-topline{top:91px;font-size:8px}
+  .hero-content{margin-top:30px}
+  .hero h1{font-size:76px;letter-spacing:-3px;margin:20px 0}
+  .hero-copy{font-size:13px;max-width:290px}
+  .hero-actions{gap:20px;flex-wrap:wrap}
+  .button{height:49px;padding:0 17px;gap:22px;font-size:11px}
+  .text-link{font-size:11px}
+  .hero-bottom{bottom:22px}
+  .hero-caption{display:none}
+  .scroll-cue{font-size:9px}
+  .hero-control{height:33px;width:33px}
+  .section-wrap{padding:78px 7%}
+  .intro-grid,.contact-grid{grid-template-columns:1fr;gap:25px}
+  .intro h2,.section-heading h2{font-size:54px}
+  .intro-side p,.section-heading>p{font-size:13px}
+  .intro-rule{margin-top:55px;font-size:7px}
+  .intro-rule span:last-child{display:none}
+  .section-heading{align-items:start;flex-direction:column;gap:10px}
+  .filter-row{gap:22px;margin:35px 0 23px}
+  .car-grid{grid-template-columns:1fr;gap:32px}
+  .car-image{height:250px}
+  .car-meta h3{font-size:23px}
+  .feature{height:590px;padding:0 7%}
+  .feature-photo{background-position:58% center}
+  .feature-content h2{font-size:72px}
+  .branch-panel{grid-template-columns:1fr auto;gap:15px}
+  .branch-mark{grid-column:1/-1}
+  .branch-info h3{font-size:17px}
+  .branch-info p{font-size:11px}
+  .round-link{height:42px;width:42px}
+  .contact-grid{margin-top:25px}
+  .contact h2{font-size:64px}
+  .contact form{margin-top:15px}
+  .footer{padding:22px 7%;flex-wrap:wrap}
+  .footer>span{order:3;width:100%;text-align:center}
+  .footer>a:last-child{font-size:9px}
+
+  .intro-car{width:115vw;bottom:22%}
+  .intro-caption{bottom:12%}
+  .intro-skip{bottom:20px;right:18px}
+  .intro-brand{top:12%}
 }
 
 @media(prefers-reduced-motion:reduce){
-*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .cinematic-intro{display:none}
+  *,*:before,*:after{
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+  }
 }
