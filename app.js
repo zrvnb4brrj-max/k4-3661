@@ -1,4 +1,4 @@
-
+// MOBILE MENU
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".desktop-nav");
 
@@ -14,7 +14,7 @@ nav?.querySelectorAll("a").forEach(link => {
   });
 });
 
-// تصفية السيارات
+// CAR FILTERS
 const filters = document.querySelectorAll(".filter");
 const cards = document.querySelectorAll(".car-card");
 
@@ -26,12 +26,14 @@ filters.forEach(filter => {
     const category = filter.dataset.filter;
 
     cards.forEach(card => {
-      card.hidden = category !== "all" && card.dataset.category !== category;
+      card.hidden =
+        category !== "all" &&
+        card.dataset.category !== category;
     });
   });
 });
 
-// نموذج التواصل التجريبي
+// DEMO CONTACT FORM
 document.querySelector("#lead-form")?.addEventListener("submit", event => {
   event.preventDefault();
 
@@ -43,7 +45,7 @@ document.querySelector("#lead-form")?.addEventListener("submit", event => {
   note.classList.add("form-success");
 });
 
-// حركة صورة الواجهة الرئيسية
+// HERO IMAGE MOVEMENT
 const hero = document.querySelector(".hero");
 const heroImage = document.querySelector(".hero-image");
 
@@ -68,3 +70,52 @@ hero?.addEventListener("pointermove", event => {
 hero?.addEventListener("pointerleave", () => {
   heroImage.style.transform = "";
 });
+
+// CINEMATIC INTRO
+(() => {
+  const intro = document.querySelector("#cinematicIntro");
+  const skip = document.querySelector("#introSkip");
+
+  if (!intro) return;
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  const finishIntro = () => {
+    intro.classList.add("is-hidden");
+    document.body.style.overflow = "";
+  };
+
+  if (reducedMotion) {
+    finishIntro();
+    return;
+  }
+
+  // لا تعرض المقدمة أكثر من مرة في الجلسة نفسها
+  if (sessionStorage.getItem("kiaIntroPlayed")) {
+    finishIntro();
+    return;
+  }
+
+  sessionStorage.setItem("kiaIntroPlayed", "true");
+
+  document.body.style.overflow = "hidden";
+
+  // تشغيل كشحة الأنوار بعد توقف السيارة
+  const lightTimer = setTimeout(() => {
+    intro.classList.add("lights-on");
+  }, 3900);
+
+  // الانتقال إلى الموقع
+  const endTimer = setTimeout(() => {
+    finishIntro();
+  }, 6200);
+
+  // زر تخطي المقدمة
+  skip?.addEventListener("click", () => {
+    clearTimeout(lightTimer);
+    clearTimeout(endTimer);
+    finishIntro();
+  });
+})();
